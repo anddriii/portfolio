@@ -25,6 +25,30 @@ export default function ProjectsSection() {
 
 export const projects = [
   {
+    title: 'Kita Futsal',
+    description:
+      'Kita Futsal is a mini soccer field booking platform with real-time hourly schedules, Midtrans Snap checkout and automatic invoices. Four Go (Gin) services — users, fields, orders and payments — backed by PostgreSQL, Kafka events and a Redis cache, served through a Next.js front end.',
+    link: 'https://kitafutsal.gondrii.web.id/',
+    tech: ['Next.js', 'TailwindCSS', 'Golang', 'PostgreSQL', 'Kafka', 'Redis', 'Midtrans'],
+    url: '/images/kitaFutsal.png',
+  },
+  {
+    title: 'WarungGo',
+    description:
+      'WarungGo is a daily fresh-market grocery platform delivering produce picked at dawn in Lembang & Ciwidey. Five ASP.NET Core minimal-API services, one PostgreSQL database each, a shared Redis cache/session, RabbitMQ event bus, JWT Bearer auth, EF Core + Npgsql and Xendit payments.',
+    link: 'https://warunggo.gondrii.web.id/',
+    tech: ['ASP.NET Core', 'PostgreSQL', 'Redis', 'RabbitMQ', 'EF Core', 'JWT', 'Xendit'],
+    url: '/images/warunggo.png',
+  },
+  {
+    title: 'Desa Wisata Matangaji',
+    description:
+      'A smart homestay management platform for Desa Matangaji, Kabupaten Cirebon, built with Bapperida Kabupaten Cirebon as an undergraduate thesis project. Homestay catalog, anti-overbooking booking flow, owner/admin dashboard, reviews and a documented REST API, plus a Gemini-powered AI chatbot for tourism info and an interactive Leaflet GIS module (marker clustering, Haversine radius search, accessibility scoring from nearby attractions and road condition). Validated through black-box testing and UAT (89.33% usability score).',
+    link: 'https://desawisata.designme.my.id/',
+    tech: ['Laravel', 'PHP', 'MySQL', 'Leaflet GIS', 'Gemini AI'],
+    url: '/images/desa-wisata.png',
+  },
+  {
     title: 'Kita Recipes',
     description:
       'Kita Recipes is a web platform designed for sharing and discovering food recipes.',
@@ -48,13 +72,4 @@ export const projects = [
     tech: ['React', 'TailwindCSS', 'MySQL', 'PHP', 'Laravel', 'Filament'],
     url: '/images/adcom.png',
   },
-  {
-    title: 'Kita Futsal',
-    description:
-      'Kita Futsal is a mini soccer field booking website that makes it easy for players to choose schedules, check prices, and complete payments online. Convenient, fast, and accessible anytime.',
-    link: 'https://github.com/anddriii/kita-futsal.git',
-    tech: ['React', 'TailwindCSS', 'PostgreSQL', 'Golang', 'Kafka', 'Midtrans'],
-    url: '/images/kitaFutsal.png',
-  },
-  
 ];
